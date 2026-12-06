@@ -124,7 +124,7 @@ only500 = st.sidebar.toggle("Limit search to Nifty 500", value=False,
                             help="Off = search all NSE-listed companies. Nifty 500 names carry a sector tag for peer comparison.")
 pool = U[U["in_nifty500"]] if only500 else U
 labels = (pool["symbol"] + " – " + pool["name"]).tolist()
-default = labels.index(next(l for l in labels if l.startswith("TATASTEEL "))) if any(l.startswith("TATASTEEL ") for l in labels) else 0
+default = labels.index(next(l for l in labels if l.startswith("ASIANPAINT "))) if any(l.startswith("ASIANPAINT ") for l in labels) else 0
 
 principal_basis = st.sidebar.selectbox("DSCR principal basis", list(PRINCIPAL_BASES),
                                        format_func=lambda k: PRINCIPAL_BASES[k], index=0)
